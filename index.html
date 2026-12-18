@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dave Finds — Unlocked iPhones from USA, delivered to Kenya</title>
+<title>Dave Finds — Unlocked iPhones, Samsung & Pixel from USA, delivered to Kenya</title>
 <style>
 * { box-sizing: border-box; }
 body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -37,9 +37,12 @@ header p { margin: 3px 0 0 0; font-size: 0.8rem; color: #aaa; }
 .card-meta { font-size: 0.8rem; color: #666; margin: 0 0 10px 0; line-height: 1.4; }
 .card-price { font-size: 1.35rem; font-weight: 900; color: #000; margin: 0 0 4px 0; }
 .card-badge { display: inline-block; font-size: 0.7rem; font-weight: 800;
-              border-radius: 6px; padding: 3px 8px; margin-top: 8px; }
+              border-radius: 6px; padding: 3px 8px; margin-top: 8px; margin-right: 6px; }
 .card-badge.deal { background: #fdecec; color: #b00; }
 .card-badge.low { background: #ecfdf5; color: #065f46; }
+.card-badge.down { background: #ecfdf5; color: #065f46; }
+.card-badge.up { background: #fef3c7; color: #92400e; }
+.card-badge.stable { background: #f3f4f6; color: #4b5563; }
 .card-btn { margin-top: 10px; background: #25d366; color: #fff; border: none;
             border-radius: 8px; padding: 10px; font-weight: 800; font-size: 0.9rem;
             width: 100%; cursor: pointer; text-align: left; }
@@ -48,6 +51,15 @@ header p { margin: 3px 0 0 0; font-size: 0.8rem; color: #aaa; }
 .empty h3 { color: #111; margin-top: 0; }
 .section { max-width: 1100px; margin: 0 auto; padding: 20px 16px; }
 .section h3 { font-size: 1.1rem; margin: 0 0 14px 0; color: #000; }
+.trend-summary { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 16px; margin-bottom: 20px; }
+.trend-row { display: flex; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid #f3f4f6; }
+.trend-row:last-child { border-bottom: none; }
+.trend-brand { font-weight: 800; min-width: 140px; font-size: 0.95rem; }
+.trend-pill { font-size: 0.75rem; font-weight: 800; border-radius: 6px; padding: 4px 10px; margin-left: auto; }
+.trend-pill.down { background: #ecfdf5; color: #065f46; }
+.trend-pill.up { background: #fef3c7; color: #92400e; }
+.trend-pill.stable { background: #f3f4f6; color: #4b5563; }
+.trend-avg { font-size: 0.85rem; color: #666; }
 .calculator { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 16px; }
 .calculator label { display: block; font-size: 0.78rem; color: #666; margin-top: 12px; margin-bottom: 4px; }
 .calculator input { width: 100%; border: 1px solid #ccc; border-radius: 6px;
@@ -77,18 +89,23 @@ header p { margin: 3px 0 0 0; font-size: 0.8rem; color: #aaa; }
 <body>
 <header>
   <h1>Dave Finds</h1>
-  <p>Unlocked iPhones from the USA · Delivered to Kenya</p>
+  <p>Unlocked iPhones, Samsung & Pixel from the USA · Delivered to Kenya</p>
 </header>
 
 <div class="hero">
-  <h2>Buy unlocked iPhones · Real landed cost to your door</h2>
-  <p>Prices include the phone, 3% insurance, shipping, and KES 2,000 service fee · Rate: 135 KES / $1</p>
+  <h2>Buy unlocked phones · Real landed cost to your door</h2>
+  <p>Prices include the phone, insurance, shipping, and service fee · Rate: 135 KES / $1</p>
   <a href="https://wa.me/254742906820" class="cta-bar">DM 'PHONE' on WhatsApp to order</a>
+</div>
+
+<div class="section trend-summary">
+  <h3>Price trends — is it going up or down?</h3>
+  <div id="trend-list"></div>
 </div>
 
 <div class="section filters">
   <label>Search</label>
-  <input type="search" id="search" placeholder="iPhone 15, 16, SE…">
+  <input type="search" id="search" placeholder="iPhone 15, S24, Pixel 9…">
   <label>Condition</label>
   <select id="cond"><option value="">All conditions</option></select>
   <label>Storage</label>
@@ -143,6 +160,7 @@ async function load(){
     data = await r.json();
     phones = data.deals;
     setupFilters(data.conditions || [], data.storages || []);
+    renderTrends(phones);
     renderPhones(phones);
   }catch(e){
     document.getElementById('phones').innerHTML =
@@ -175,6 +193,13 @@ function setupFilters(conditions, storages){
   document.getElementById('sort').addEventListener('change', renderPhones);
 }
 function fmt(n){ return n.toFixed(0).replace(/\d(?=(\d{3})+\.)/g, '$&,'); }
+function brandOf(model){
+  const m = model.toLowerCase();
+  if (m.includes('iphone')) return 'iPhone';
+  if (m.includes('samsung') || m.includes('galaxy')) return 'Samsung';
+  if (m.includes('pixel')) return 'Google Pixel';
+  return 'Other';
+}
 function applyFilters(list){
   const search = document.getElementById('search').value.toLowerCase().trim();
   const cond = document.getElementById('cond').value;
@@ -200,6 +225,31 @@ function applySort(list){
   }
   return arr;
 }
+function renderTrends(list){
+  const container = document.getElementById('trend-list');
+  const byBrand = {};
+  for (const p of list){
+    const b = brandOf(p.Model);
+    if (!byBrand[b]) byBrand[b] = [];
+    byBrand[b].push(p);
+  }
+  const brands = Object.keys(byBrand).sort();
+  container.innerHTML = '';
+  for (const b of brands){
+    const items = byBrand[b];
+    const avgPct = items.reduce((s,p)=>s+(p.Pct_vs_Avg||0),0)/items.length;
+    const trend = avgPct <= -7 ? 'down' : (avgPct >= 7 ? 'up' : 'stable');
+    const label = trend === 'down' ? 'Price going down' : (trend === 'up' ? 'Price going up' : 'Stable');
+    const row = document.createElement('div');
+    row.className = 'trend-row';
+    row.innerHTML = `
+      <div class="trend-brand">${b}</div>
+      <span class="trend-pill ${trend}">${label}</span>
+      <span class="trend-avg">${items.length} models · avg ${fmt(items.reduce((s,p)=>s+p.Latest_USD,0)/items.length)} USD</span>
+    `;
+    container.appendChild(row);
+  }
+}
 function renderPhones(){
   const filtered = applyFilters(phones);
   const sorted = applySort(filtered);
@@ -217,11 +267,13 @@ function renderPhones(){
   for (const p of sorted){
     const card = document.createElement('div');
     card.className = 'card';
-    const img = p.Image_URL ? p.Image_URL : 'https://via.placeholder.com/300x180?text=iPhone';
-    const badge = p.Deal_Alert.startsWith('DEAL')
+    const img = p.Image_URL ? p.Image_URL : 'https://via.placeholder.com/300x180?text=Phone';
+    const badgeDeal = p.Deal_Alert.startsWith('DEAL')
       ? '<span class="card-badge deal">DEAL 7%+ OFF</span>'
-      : (p.Deal_Alert.startsWith('ALL-TIME')
-        ? '<span class="card-badge low">ALL-TIME LOW</span>' : '');
+      : (p.Deal_Alert.startsWith('ALL-TIME') ? '<span class="card-badge low">ALL-TIME LOW</span>' : '');
+    const badgeTrend = p.Trend === 'declining'
+      ? '<span class="card-badge down">Price going down</span>'
+      : (p.Trend === 'surging' ? '<span class="card-badge up">Price going up</span>' : '<span class="card-badge stable">Stable</span>');
     const waMsg = encodeURIComponent(
       'DM PHONE to order: ' + p.Model + ' | ' + (p.Storage || 'Storage n/a') + ' | ' +
       (p.Condition || 'Condition n/a') + ' | KES ' + fmt(p.Latest_Landed_KES)
@@ -232,7 +284,7 @@ function renderPhones(){
         <div class="card-title">${p.Model}</div>
         <div class="card-meta">${p.Storage || 'Storage n/a'} · ${p.Condition || 'Condition n/a'} · Unlocked</div>
         <div class="card-price">KES <span class="kes">${fmt(p.Latest_Landed_KES)}</span></div>
-        ${badge}
+        ${badgeDeal}${badgeTrend}
         <button class="card-btn" onclick="location.href='https://wa.me/254742906820?text=${waMsg}'">
           DM 'PHONE' to order on WhatsApp
         </button>

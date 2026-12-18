@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 17:05 UTC",
+ "generated_at": "2026-12-18 17:10 UTC",
  "rate": 135.0,
  "total_rows": 38,
  "conditions": [
@@ -18,13 +18,15 @@
   {
    "Model": "iPhone SE (2020) • Unlocked",
    "Storage": "64 GB",
-   "Condition": "Fair",
+   "Condition": "Good",
    "Date": "2026-12-18",
-   "Latest_USD": 99.0,
-   "Avg_USD": 99.0,
-   "All_Time_Low_USD": 99.0,
-   "Latest_Landed_KES": 18195.95,
+   "Latest_USD": 97.88,
+   "Avg_USD": 97.88,
+   "All_Time_Low_USD": 97.88,
+   "Latest_Landed_KES": 18040.21,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-se-2020-64-gb-black-unlocked/aa9551de-d3f1-4037-a2d4-5fc1893b2301",
    "Image_URL": "",
    "Rating": ""
@@ -39,6 +41,8 @@
    "All_Time_Low_USD": 120.0,
    "Latest_Landed_KES": 21116.0,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-8-plus-64-gb-space-gray-unlocked/04251263-993c-41db-bb70-6c13497af491",
    "Image_URL": "",
    "Rating": ""
@@ -46,14 +50,16 @@
   {
    "Model": "iPhone SE (2022) • Unlocked",
    "Storage": "64 GB",
-   "Condition": "Good",
+   "Condition": "Fair",
    "Date": "2026-12-18",
-   "Latest_USD": 120.55,
-   "Avg_USD": 120.55,
-   "All_Time_Low_USD": 120.55,
-   "Latest_Landed_KES": 21192.48,
+   "Latest_USD": 125.0,
+   "Avg_USD": 125.0,
+   "All_Time_Low_USD": 125.0,
+   "Latest_Landed_KES": 21811.25,
    "Deal_Alert": "ALL-TIME LOW",
-   "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-se-2022-64-gb-starlight-fully-unlocked-gsm-cdma/862f8c1b-4826-44f4-8805-e50136af893e",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
+   "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-se-2022-64-gb-midnight-fully-unlocked-gsm-cdma/4757e702-ba20-4f94-a0b2-7b02b41c7648",
    "Image_URL": "",
    "Rating": ""
   },
@@ -67,6 +73,8 @@
    "All_Time_Low_USD": 129.0,
    "Latest_Landed_KES": 22367.45,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-xr-64-gb-productred-unlocked/5fad8384-fc65-421d-b0f2-56db0c33f011",
    "Image_URL": "",
    "Rating": ""
@@ -81,21 +89,9 @@
    "All_Time_Low_USD": 142.0,
    "Latest_Landed_KES": 24175.1,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-xs-64-gb-space-gray-unlocked/67e02362-10b7-4636-b3c0-38e411555435",
-   "Image_URL": "",
-   "Rating": ""
-  },
-  {
-   "Model": "iPhone 11 • Unlocked",
-   "Storage": "64 GB",
-   "Condition": "Fair",
-   "Date": "2026-12-18",
-   "Latest_USD": 143.0,
-   "Avg_USD": 143.0,
-   "All_Time_Low_USD": 143.0,
-   "Latest_Landed_KES": 24314.15,
-   "Deal_Alert": "ALL-TIME LOW",
-   "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-11-64-gb-black-unlocked-gsm/49fbcceb-6d56-42e4-8ccc-b7bb1dfa8ae4",
    "Image_URL": "",
    "Rating": ""
   },
@@ -109,6 +105,8 @@
    "All_Time_Low_USD": 145.0,
    "Latest_Landed_KES": 24592.25,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-x-256-gb-space-gray-unlocked/9a4ed129-3d61-48c8-949a-8e506917259f",
    "Image_URL": "",
    "Rating": ""
@@ -123,7 +121,25 @@
    "All_Time_Low_USD": 164.0,
    "Latest_Landed_KES": 27234.2,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-12-mini-64-gb-black-unlocked/60012175-0180-4341-8f6e-1af9f8cdf523",
+   "Image_URL": "",
+   "Rating": ""
+  },
+  {
+   "Model": "iPhone 11 • Unlocked",
+   "Storage": "64 GB",
+   "Condition": "Fair",
+   "Date": "2026-12-18",
+   "Latest_USD": 169.0,
+   "Avg_USD": 169.0,
+   "All_Time_Low_USD": 169.0,
+   "Latest_Landed_KES": 27929.45,
+   "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
+   "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-11-64-gb-black-unlocked-gsm/49fbcceb-6d56-42e4-8ccc-b7bb1dfa8ae4",
    "Image_URL": "",
    "Rating": ""
   },
@@ -137,6 +153,8 @@
    "All_Time_Low_USD": 169.0,
    "Latest_Landed_KES": 27929.45,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-11-pro-64-gb-space-gray-unlocked/2b4b176a-c13d-498b-968f-013273eb9784",
    "Image_URL": "",
    "Rating": ""
@@ -151,6 +169,8 @@
    "All_Time_Low_USD": 172.0,
    "Latest_Landed_KES": 28346.6,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-12-64-gb-black-unlocked/233eb774-20da-4381-8392-04d3e945b9da",
    "Image_URL": "",
    "Rating": ""
@@ -165,6 +185,8 @@
    "All_Time_Low_USD": 205.0,
    "Latest_Landed_KES": 32935.25,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-13-128-gb-midnight-fully-unlocked-gsm-cdma/6d4ad966-db97-4d88-b409-b28cc2a0f8c9",
    "Image_URL": "",
    "Rating": ""
@@ -179,6 +201,8 @@
    "All_Time_Low_USD": 218.0,
    "Latest_Landed_KES": 34742.9,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-13-128-gb-pink-fully-unlocked-gsm-cdma/372021fe-531a-4683-a805-ee6acc6aea6c",
    "Image_URL": "",
    "Rating": ""
@@ -193,6 +217,8 @@
    "All_Time_Low_USD": 226.0,
    "Latest_Landed_KES": 35855.3,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-11-pro-max-256-gb-space-gray-unlocked/1c7a706c-b439-47e5-8554-4e1462763b24",
    "Image_URL": "",
    "Rating": ""
@@ -207,6 +233,8 @@
    "All_Time_Low_USD": 250.0,
    "Latest_Landed_KES": 39192.5,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-14-128-gb-blue-fully-unlocked-gsm-cdma/50389d63-9bc8-48cc-a725-b506826b918d",
    "Image_URL": "",
    "Rating": ""
@@ -216,12 +244,14 @@
    "Storage": "128 GB",
    "Condition": "Fair",
    "Date": "2026-12-18",
-   "Latest_USD": 270.0,
-   "Avg_USD": 270.0,
-   "All_Time_Low_USD": 270.0,
-   "Latest_Landed_KES": 41973.5,
+   "Latest_USD": 252.38,
+   "Avg_USD": 252.38,
+   "All_Time_Low_USD": 252.38,
+   "Latest_Landed_KES": 39523.44,
    "Deal_Alert": "ALL-TIME LOW",
-   "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-12-pro-128-gb-silver-unlocked/df590b98-8484-4b21-b784-99b1538db7c0",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
+   "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-12-pro-128-gb-graphite-unlocked/e19e0bad-531b-4bcc-af24-d6a066359f76",
    "Image_URL": "",
    "Rating": ""
   },
@@ -235,6 +265,8 @@
    "All_Time_Low_USD": 284.0,
    "Latest_Landed_KES": 43920.2,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-xs-max-512-gb-space-gray-unlocked/8261544b-ac95-41ac-9e57-e564acd600d7",
    "Image_URL": "",
    "Rating": ""
@@ -249,6 +281,8 @@
    "All_Time_Low_USD": 300.0,
    "Latest_Landed_KES": 46145.0,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-14-plus-128-gb-midnight-fully-unlocked-gsm-cdma/cf74a3f5-4652-4a14-9836-045587769ca4",
    "Image_URL": "",
    "Rating": ""
@@ -263,6 +297,8 @@
    "All_Time_Low_USD": 304.0,
    "Latest_Landed_KES": 46701.2,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-12-pro-max-128-gb-pacific-blue-unlocked/90846aff-b4d1-494f-b174-12b5752d70ea",
    "Image_URL": "",
    "Rating": ""
@@ -277,6 +313,8 @@
    "All_Time_Low_USD": 316.0,
    "Latest_Landed_KES": 48369.8,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-13-pro-128-gb-graphite-fully-unlocked-gsm-cdma/094b7262-78cb-4826-938e-c3ba597fc8e6",
    "Image_URL": "",
    "Rating": ""
@@ -286,11 +324,13 @@
    "Storage": "128 GB",
    "Condition": "Fair",
    "Date": "2026-12-18",
-   "Latest_USD": 352.0,
-   "Avg_USD": 352.0,
-   "All_Time_Low_USD": 352.0,
-   "Latest_Landed_KES": 53375.6,
+   "Latest_USD": 363.0,
+   "Avg_USD": 363.0,
+   "All_Time_Low_USD": 363.0,
+   "Latest_Landed_KES": 54905.15,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-15-128-gb-black-unlocked/c8fc0d62-5daa-48f0-ba1e-4c41b4612249",
    "Image_URL": "",
    "Rating": ""
@@ -305,6 +345,8 @@
    "All_Time_Low_USD": 365.68,
    "Latest_Landed_KES": 55277.8,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-14-pro-128-gb-space-black-fully-unlocked-gsm-cdma/18374fe3-57fc-4aa8-8377-821b255d6349",
    "Image_URL": "",
    "Rating": ""
@@ -319,6 +361,8 @@
    "All_Time_Low_USD": 367.0,
    "Latest_Landed_KES": 55461.35,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-16e-128-gb-black-unlocked/7e0b0ace-6618-4b1c-8e8a-bc2617c4f812",
    "Image_URL": "",
    "Rating": ""
@@ -333,6 +377,8 @@
    "All_Time_Low_USD": 373.0,
    "Latest_Landed_KES": 56295.65,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-15-plus-128-gb-black-unlocked/05142a1a-d99b-428c-8ba6-4b085c329e18",
    "Image_URL": "",
    "Rating": ""
@@ -347,6 +393,8 @@
    "All_Time_Low_USD": 383.0,
    "Latest_Landed_KES": 57686.15,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-13-pro-max-256-gb-sierra-blue-fully-unlocked-gsm-cdma/0a90bc81-f5e6-415c-a781-18aa7f9cbe17",
    "Image_URL": "",
    "Rating": ""
@@ -361,6 +409,8 @@
    "All_Time_Low_USD": 420.0,
    "Latest_Landed_KES": 62831.0,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-14-pro-max-256-gb-space-black-fully-unlocked-gsm-cdma/b35b984a-6b52-4da5-b86e-cb1d299d6be1",
    "Image_URL": "",
    "Rating": ""
@@ -375,6 +425,8 @@
    "All_Time_Low_USD": 429.0,
    "Latest_Landed_KES": 64082.45,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-15-pro-128-gb-blue-titanium-unlocked/630d3534-d5d5-4bfe-b463-96d492cf236f",
    "Image_URL": "",
    "Rating": ""
@@ -389,6 +441,8 @@
    "All_Time_Low_USD": 469.99,
    "Latest_Landed_KES": 69782.11,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-16-128-gb-black-unlocked/1cc63d15-bcc7-4068-b203-2ddcf6c74167",
    "Image_URL": "",
    "Rating": ""
@@ -403,6 +457,8 @@
    "All_Time_Low_USD": 498.0,
    "Latest_Landed_KES": 73676.9,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-16-plus-128-gb-black-unlocked/5e8416df-1551-4c05-a70c-2741c9659a3a",
    "Image_URL": "",
    "Rating": ""
@@ -417,6 +473,8 @@
    "All_Time_Low_USD": 512.0,
    "Latest_Landed_KES": 75623.6,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-16-pro-128-gb-black-titanium-unlocked/884dad19-0db0-4c79-954d-b88e078cec19",
    "Image_URL": "",
    "Rating": ""
@@ -431,6 +489,8 @@
    "All_Time_Low_USD": 520.18,
    "Latest_Landed_KES": 76761.03,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-15-pro-max-256-gb-black-titanium-unlocked/39357e4a-02a9-4392-b750-8be737fdbb82",
    "Image_URL": "",
    "Rating": ""
@@ -445,6 +505,8 @@
    "All_Time_Low_USD": 552.94,
    "Latest_Landed_KES": 81316.31,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-17e-256-gb-black-unlocked/5a3ec8c2-1342-48a1-a318-bdd0afee0948",
    "Image_URL": "",
    "Rating": ""
@@ -459,6 +521,8 @@
    "All_Time_Low_USD": 608.0,
    "Latest_Landed_KES": 88972.4,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-16-pro-max-256-gb-black-titanium-unlocked/9b7b992c-fbdc-4a9b-bcb2-058ee3108644",
    "Image_URL": "",
    "Rating": ""
@@ -473,6 +537,8 @@
    "All_Time_Low_USD": 684.0,
    "Latest_Landed_KES": 99540.2,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-air-256-gb-space-black-unlocked/dafe0801-a974-4b1a-8902-6834a4e3cba4",
    "Image_URL": "",
    "Rating": ""
@@ -487,6 +553,8 @@
    "All_Time_Low_USD": 693.0,
    "Latest_Landed_KES": 100791.65,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-17-256-gb-black-unlocked/d881c5dd-b99e-4673-989a-defc19823f31",
    "Image_URL": "",
    "Rating": ""
@@ -501,6 +569,8 @@
    "All_Time_Low_USD": 867.0,
    "Latest_Landed_KES": 124986.35,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-17-pro-256-gb-deep-blue-unlocked/180a19b9-e9c0-4a4d-91d5-9f1c402b2dd4",
    "Image_URL": "",
    "Rating": ""
@@ -515,6 +585,8 @@
    "All_Time_Low_USD": 975.0,
    "Latest_Landed_KES": 140003.75,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-17-pro-max-256-gb-cosmic-orange-unlocked/dfc52233-2830-4dee-8f09-aca41eb7a4c9",
    "Image_URL": "",
    "Rating": ""
@@ -529,6 +601,8 @@
    "All_Time_Low_USD": 1194.0,
    "Latest_Landed_KES": 170455.7,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-18-pro-256-gb-black-unlocked/90c3523c-d60c-44ed-8d83-93369e33ea10",
    "Image_URL": "",
    "Rating": ""
@@ -543,6 +617,8 @@
    "All_Time_Low_USD": 2278.0,
    "Latest_Landed_KES": 321185.9,
    "Deal_Alert": "ALL-TIME LOW",
+   "Pct_vs_Avg": 0.0,
+   "Trend": "stable",
    "BackMarket_URL": "https://www.backmarket.com/en-us/p/iphone-18-pro-max-2000-gb-black-unlocked/81722800-7aa3-49b1-88fb-510169845bf3",
    "Image_URL": "",
    "Rating": ""
