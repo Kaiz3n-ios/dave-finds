@@ -3,307 +3,900 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dave Finds — Unlocked iPhones, Samsung & Pixel from USA, delivered to Kenya</title>
+<title>Dave Finds — Unlocked USA Tech to Kenya · Real Landed Cost</title>
+<meta name="description" content="Unlocked phones from Back Market USA delivered to Kenya. Transparent 4-line landed cost in KES — item, 3% insurance, shipping, and flat KES 2,000 fee.">
 <style>
-* { box-sizing: border-box; }
-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-       background: #f5f5f5; color: #111; margin: 0; padding: 0; }
-header { background: #000; color: #fff; padding: 12px 16px; text-align: center; }
-header h1 { margin: 0; font-size: 1.25rem; letter-spacing: 0.5px; }
-header p { margin: 3px 0 0 0; font-size: 0.8rem; color: #aaa; }
-.hero { background: #000; color: #fff; text-align: center; padding: 20px 16px; }
-.hero h2 { margin: 0 0 6px 0; font-size: 1.3rem; }
-.hero p { margin: 0 0 14px 0; font-size: 0.9rem; color: #ddd; }
-.cta-bar { display: inline-block; background: #25d366; color: #fff; border: none;
-           border-radius: 8px; padding: 12px 18px; font-weight: 800; font-size: 0.95rem;
-           text-decoration: none; cursor: pointer; }
-.cta-bar:active { background: #1ebe57; }
-.filters { background: #fff; border-bottom: 1px solid #ddd; padding: 12px 16px;
-           display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-.filters label { font-size: 0.75rem; color: #666; font-weight: 700; text-transform: uppercase; }
-.filters select, .filters input[type="search"] {
-  border: 1px solid #ccc; border-radius: 6px; padding: 8px 10px; font-size: 0.9rem;
-  background: #fff; min-width: 140px;
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --brand: #0f172a;
+  --wa: #16a34a;
+  --wa-dark: #15803d;
+  --accent: #0284c7;
+  --deal-bg: #fef2f2;
+  --deal-fg: #b91c1c;
+  --low-bg: #ecfdf5;
+  --low-fg: #047857;
+  --warn-bg: #fffbeb;
+  --warn-fg: #b45309;
+  --neutral-bg: #f1f5f9;
+  --neutral-fg: #475569;
+  --radius: 12px;
 }
-.filters input[type="search"] { min-width: 200px; }
-.filter-count { font-size: 0.8rem; color: #666; margin-left: auto; font-weight: 700; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-        gap: 14px; padding: 16px; max-width: 1100px; margin: 0 auto; }
-.card { background: #fff; border: 1px solid #ddd; border-radius: 10px;
-        overflow: hidden; display: flex; flex-direction: column; height: 100%; }
-.card-img { width: 100%; height: 180px; background: #eee; object-fit: cover; display: block; }
-.card-body { padding: 12px; flex: 1; display: flex; flex-direction: column; }
-.card-title { font-size: 1rem; font-weight: 800; margin: 0 0 6px 0; line-height: 1.25; }
-.card-meta { font-size: 0.8rem; color: #666; margin: 0 0 10px 0; line-height: 1.4; }
-.card-price { font-size: 1.35rem; font-weight: 900; color: #000; margin: 0 0 4px 0; }
-.card-badge { display: inline-block; font-size: 0.7rem; font-weight: 800;
-              border-radius: 6px; padding: 3px 8px; margin-top: 8px; margin-right: 6px; }
-.card-badge.deal { background: #fdecec; color: #b00; }
-.card-badge.low { background: #ecfdf5; color: #065f46; }
-.card-badge.down { background: #ecfdf5; color: #065f46; }
-.card-badge.up { background: #fef3c7; color: #92400e; }
-.card-badge.stable { background: #f3f4f6; color: #4b5563; }
-.card-btn { margin-top: 10px; background: #25d366; color: #fff; border: none;
-            border-radius: 8px; padding: 10px; font-weight: 800; font-size: 0.9rem;
-            width: 100%; cursor: pointer; text-align: left; }
-.card-btn:active { background: #1ebe57; }
-.empty { text-align: center; padding: 40px; color: #666; }
-.empty h3 { color: #111; margin-top: 0; }
-.section { max-width: 1100px; margin: 0 auto; padding: 20px 16px; }
-.section h3 { font-size: 1.1rem; margin: 0 0 14px 0; color: #000; }
-.trend-summary { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 16px; margin-bottom: 20px; }
-.trend-row { display: flex; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid #f3f4f6; }
-.trend-row:last-child { border-bottom: none; }
-.trend-brand { font-weight: 800; min-width: 140px; font-size: 0.95rem; }
-.trend-pill { font-size: 0.75rem; font-weight: 800; border-radius: 6px; padding: 4px 10px; margin-left: auto; }
-.trend-pill.down { background: #ecfdf5; color: #065f46; }
-.trend-pill.up { background: #fef3c7; color: #92400e; }
-.trend-pill.stable { background: #f3f4f6; color: #4b5563; }
-.trend-avg { font-size: 0.85rem; color: #666; }
-.calculator { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 16px; }
-.calculator label { display: block; font-size: 0.78rem; color: #666; margin-top: 12px; margin-bottom: 4px; }
-.calculator input { width: 100%; border: 1px solid #ccc; border-radius: 6px;
-                    padding: 10px; font-size: 1rem; background: #fafafa; }
-.calculator button.calc { width: 100%; background: #000; color: #fff; border: none;
-                          border-radius: 8px; padding: 12px; font-weight: 800;
-                          font-size: 1rem; margin-top: 14px; cursor: pointer; }
-.calculator button.calc:active { background: #333; }
-.receipt { background: #f7f7f7; border: 1px solid #ddd; border-radius: 8px; padding: 12px;
-           margin-top: 14px; }
-.receipt .line { display: flex; justify-content: space-between; padding: 5px 0;
-                 font-size: 0.9rem; border-bottom: 1px solid #eee; }
-.receipt .line:last-child { border-bottom: none; font-weight: 800; color: #000;
-                            font-size: 1.1rem; border-top: 2px solid #25d366;
-                            margin-top: 8px; padding-top: 8px; }
-.receipt .lbl { color: #666; }
-.receipt .kes { color: #25d366; font-weight: 800; }
-.explainer { font-size: 0.85rem; color: #666; line-height: 1.5; margin-top: 10px; }
-.footer { background: #000; color: #888; text-align: center; padding: 20px 16px;
-          font-size: 0.8rem; }
-.whatsapp-link { color: #25d366; text-decoration: none; font-weight: 800; }
-.hide { display: none; }
-.tel { color: #25d366; text-decoration: none; font-weight: 800; }
-@media (max-width: 480px) { .hero h2 { font-size: 1.1rem; } .filters { flex-direction: column; align-items: stretch; } }
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  margin: 0;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+header {
+  background: var(--brand);
+  color: #fff;
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.nav {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.logo { font-weight: 900; font-size: 1.15rem; letter-spacing: 0.3px; }
+.logo span { color: #4ade80; }
+.nav-sub { font-size: 0.78rem; color: #94a3b8; }
+.hero {
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+  color: #fff;
+  padding: 28px 16px 24px;
+  text-align: center;
+}
+.hero h1 { margin: 0 auto 8px; font-size: 1.55rem; max-width: 680px; line-height: 1.2; letter-spacing: -0.02em; }
+.hero p { margin: 0 auto 18px; color: #cbd5e1; font-size: 0.94rem; max-width: 620px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.btn-wa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--wa);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 800;
+  font-size: 0.92rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn-wa:hover, .btn-wa:active { background: var(--wa-dark); }
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.22);
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: -16px;
+  position: relative;
+  z-index: 2;
+}
+.stat {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  box-shadow: 0 2px 8px rgba(15,23,42,0.04);
+}
+.stat .k { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; }
+.stat .v { font-size: 1.08rem; font-weight: 900; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.stat .s { font-size: 0.74rem; color: var(--muted); margin-top: 2px; }
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-top: 16px;
+}
+.panel h2 { margin: 0 0 10px; font-size: 1.02rem; }
+.panel-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+.panel-note { font-size: 0.8rem; color: var(--muted); }
+.trend-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+.trend-row:last-child { border-bottom: none; padding-bottom: 0; }
+.trend-brand { font-weight: 800; min-width: 110px; }
+.trend-avg { font-size: 0.84rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.pill {
+  display: inline-block;
+  font-size: 0.71rem;
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 3px 9px;
+  white-space: nowrap;
+}
+.pill.deal { background: var(--deal-bg); color: var(--deal-fg); }
+.pill.low, .pill.down { background: var(--low-bg); color: var(--low-fg); }
+.pill.up { background: var(--warn-bg); color: var(--warn-fg); }
+.pill.neutral { background: var(--neutral-bg); color: var(--neutral-fg); }
+.filters {
+  display: grid;
+  grid-template-columns: 1.8fr repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  align-items: end;
+}
+.f-group label {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--muted);
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.f-group input, .f-group select {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 9px 10px;
+  font-size: 0.9rem;
+  background: #fff;
+  color: var(--ink);
+}
+.filter-bar-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.link-btn {
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px 0;
+  font-size: 0.82rem;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(252px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.card:hover { transform: translateY(-1px); box-shadow: 0 8px 22px rgba(15,23,42,0.07); }
+.card-media {
+  position: relative;
+  background: #f8fafc;
+  height: 188px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--line);
+}
+.card-img { width: 100%; height: 100%; object-fit: contain; padding: 10px; display: block; }
+.card-rating {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(15,23,42,0.84);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 3px 7px;
+  border-radius: 999px;
+}
+.card-body { padding: 13px; display: flex; flex-direction: column; flex: 1; }
+.card-title { font-size: 0.98rem; font-weight: 800; margin: 0 0 4px; line-height: 1.25; }
+.card-meta { font-size: 0.79rem; color: var(--muted); margin-bottom: 10px; }
+.card-price { font-size: 1.32rem; font-weight: 900; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.card-usd { font-size: 0.78rem; color: var(--muted); margin-top: 1px; font-variant-numeric: tabular-nums; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 9px 0 12px; }
+.card-actions { margin-top: auto; display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+.card-wa {
+  background: var(--wa);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-weight: 800;
+  font-size: 0.86rem;
+  cursor: pointer;
+}
+.card-wa:hover, .card-wa:active { background: var(--wa-dark); }
+.card-info {
+  background: #f1f5f9;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-weight: 700;
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+.empty { text-align: center; padding: 36px 16px; color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin-top: 16px; }
+.empty h3 { color: var(--ink); margin: 0 0 6px; }
+.calc-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 18px; align-items: start; }
+.preset-row { display: flex; gap: 8px; margin-top: 6px; }
+.preset {
+  flex: 1;
+  background: #f1f5f9;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 7px 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+}
+.preset.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+.calc-field { margin-top: 12px; }
+.calc-field label { display: block; font-size: 0.78rem; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
+.calc-field input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 1rem;
+  background: #fff;
+}
+.receipt {
+  background: #f8fafc;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px;
+}
+.receipt-title { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 800; margin-bottom: 8px; }
+.r-line { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 0.9rem; }
+.r-line span:last-child { font-variant-numeric: tabular-nums; font-weight: 600; }
+.r-total { display: flex; justify-content: space-between; gap: 10px; padding-top: 10px; margin-top: 6px; border-top: 2px solid var(--wa); font-size: 1.12rem; font-weight: 900; }
+.r-total span:last-child { color: var(--wa-dark); font-variant-numeric: tabular-nums; }
+.calc-err { color: var(--deal-fg); font-size: 0.82rem; font-weight: 700; margin-top: 8px; }
+.calc-cta { width: 100%; margin-top: 12px; }
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15,23,42,0.6);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 12px;
+  z-index: 50;
+}
+.modal {
+  background: #fff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 18px;
+}
+.modal-top { display: flex; justify-content: space-between; align-items: start; gap: 12px; margin-bottom: 12px; }
+.modal-close { background: #f1f5f9; border: none; border-radius: 999px; width: 32px; height: 32px; font-size: 1.1rem; cursor: pointer; font-weight: 800; }
+.modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
+.spark { width: 100%; height: 64px; margin-top: 10px; background: #f8fafc; border: 1px solid var(--line); border-radius: 8px; padding: 6px; }
+footer {
+  background: var(--brand);
+  color: #94a3b8;
+  text-align: center;
+  padding: 22px 16px;
+  margin-top: 28px;
+  font-size: 0.82rem;
+}
+footer a { color: #4ade80; font-weight: 800; text-decoration: none; }
+.hide { display: none !important; }
+@media (max-width: 820px) {
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .filters .f-search { grid-column: span 2; }
+  .calc-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .hero h1 { font-size: 1.28rem; }
+  .modal-backdrop { align-items: flex-end; padding: 0; }
+  .modal { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+}
+@media (min-width: 640px) {
+  .modal-backdrop { align-items: center; }
+}
 </style>
 </head>
 <body>
 <header>
-  <h1>Dave Finds</h1>
-  <p>Unlocked iPhones, Samsung & Pixel from the USA · Delivered to Kenya</p>
+  <div class="nav">
+    <div>
+      <div class="logo">Dave<span>Finds</span></div>
+      <div class="nav-sub" id="nav-sub">Unlocked USA tech · Delivered to Kenya</div>
+    </div>
+    <a class="btn-wa" style="padding:8px 13px;font-size:0.82rem;" href="https://wa.me/254742906820?text=PHONE">WhatsApp</a>
+  </div>
 </header>
 
-<div class="hero">
-  <h2>Buy unlocked phones · Real landed cost to your door</h2>
-  <p>Prices include the phone, insurance, shipping, and service fee · Rate: 135 KES / $1</p>
-  <a href="https://wa.me/254742906820" class="cta-bar">DM 'PHONE' on WhatsApp to order</a>
-</div>
-
-<div class="section trend-summary">
-  <h3>Price trends — is it going up or down?</h3>
-  <div id="trend-list"></div>
-</div>
-
-<div class="section filters">
-  <label>Search</label>
-  <input type="search" id="search" placeholder="iPhone 15, S24, Pixel 9…">
-  <label>Condition</label>
-  <select id="cond"><option value="">All conditions</option></select>
-  <label>Storage</label>
-  <select id="stor"><option value="">All storage</option></select>
-  <label>Sort by</label>
-  <select id="sort">
-    <option value="price-asc">Price: low to high</option>
-    <option value="price-desc">Price: high to low</option>
-    <option value="deal">Deals first</option>
-  </select>
-  <div class="filter-count" id="count">0 phones</div>
-</div>
-
-<div id="no-results" class="empty hide">
-  <h3>No phones match your filters</h3>
-  <p>Try clearing the condition or storage filter, or search for a different model.</p>
-  <p><strong>Available conditions:</strong> Excellent, Good, Fair</p>
-  <p><strong>Available storage:</strong> 64 GB, 128 GB, 256 GB, 512 GB</p>
-</div>
-
-<div id="phones" class="grid">
-  <div class="empty">Loading phones…</div>
-</div>
-
-<div class="section calculator">
-  <h3>Saw a phone on Back Market? Check the total cost</h3>
-  <p style="font-size:0.9rem;color:#666;margin:0 0 14px 0;">Enter the USD price you saw and get the full landed cost to your door in Kenya.</p>
-  <label>Back Market price (USD)</label>
-  <input type="number" id="usd" step="0.01" placeholder="e.g. 500">
-  <label>Exchange rate (KES per $1)</label>
-  <input type="number" id="rate" step="0.01" value="135">
-  <label>Weight (kg)</label>
-  <input type="number" id="weight" step="0.1" value="1" min="1">
-  <button class="calc" onclick="calc()">Calculate total cost</button>
-  <div id="receipt" class="receipt hide">
-    <div class="line"><span class="lbl">Total to pay (KES)</span><span class="val kes" id="i_total">—</span></div>
+<section class="hero">
+  <h1>Real landed cost to your door in Kenya</h1>
+  <p id="hero-sub">Unlocked phones tracked from Back Market USA. Every price includes the device, 3% insurance, shipping, and flat KES 2,000 service fee.</p>
+  <div class="hero-actions">
+    <a class="btn-wa" href="https://wa.me/254742906820?text=DM%20%27PHONE%27%20to%20order">DM 'PHONE' on WhatsApp</a>
+    <a class="btn-ghost" href="#calculator">Check any Back Market price</a>
   </div>
-  <p class="explainer" style="margin-top:12px;">Ready to order? <a href="https://wa.me/254742906820" class="tel">DM 'PHONE' on WhatsApp</a>.</p>
+</section>
+
+<main class="wrap">
+  <section class="stats" aria-label="Catalog summary">
+    <div class="stat">
+      <div class="k">Unlocked models</div>
+      <div class="v" id="st-count">—</div>
+      <div class="s" id="st-brands">Loading catalog…</div>
+    </div>
+    <div class="stat">
+      <div class="k">Price range (KES)</div>
+      <div class="v" id="st-range">—</div>
+      <div class="s">Full landed cost</div>
+    </div>
+    <div class="stat">
+      <div class="k">Exchange rate</div>
+      <div class="v" id="st-rate">135 KES/$</div>
+      <div class="s" id="st-updated">M-Pesa Global Visa</div>
+    </div>
+    <div class="stat">
+      <div class="k">Deal tracker</div>
+      <div class="v" id="st-deals">—</div>
+      <div class="s" id="st-dates">Waiting for data</div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>Market snapshot</h2>
+      <span class="panel-note" id="trend-note">Baseline tracking active</span>
+    </div>
+    <div id="trend-list"></div>
+  </section>
+
+  <section class="panel" aria-label="Filter phones">
+    <div class="filters">
+      <div class="f-group f-search">
+        <label for="search">Search model</label>
+        <input type="search" id="search" placeholder="iPhone 15 Pro, SE, 16…">
+      </div>
+      <div class="f-group">
+        <label for="cond">Condition</label>
+        <select id="cond"><option value="">All conditions</option></select>
+      </div>
+      <div class="f-group">
+        <label for="stor">Storage</label>
+        <select id="stor"><option value="">All storage</option></select>
+      </div>
+      <div class="f-group">
+        <label for="maxkes">Max budget</label>
+        <select id="maxkes">
+          <option value="">Any price</option>
+          <option value="30000">Under KES 30,000</option>
+          <option value="50000">Under KES 50,000</option>
+          <option value="80000">Under KES 80,000</option>
+          <option value="120000">Under KES 120,000</option>
+        </select>
+      </div>
+      <div class="f-group">
+        <label for="sort">Sort by</label>
+        <select id="sort">
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="rating-desc">Highest rated</option>
+          <option value="deal">Deals first</option>
+        </select>
+      </div>
+    </div>
+    <div class="filter-bar-meta">
+      <span id="count">0 models</span>
+      <button type="button" class="link-btn hide" id="reset-filters">Reset filters</button>
+    </div>
+  </section>
+
+  <section id="no-results" class="empty hide">
+    <h3>No phones match your filters</h3>
+    <p id="empty-hint">Try clearing a filter or broadening your search.</p>
+    <button type="button" class="btn-wa" id="empty-reset" style="margin-top:8px;">Show all models</button>
+  </section>
+
+  <section id="phones" class="grid" aria-live="polite">
+    <div class="empty" style="grid-column:1/-1;">Loading unlocked listings…</div>
+  </section>
+
+  <section id="calculator" class="panel" style="margin-top:24px;">
+    <div class="panel-head">
+      <h2>Landed Cost Calculator</h2>
+      <span class="panel-note">Exact 4-line itemized receipt · no hidden fees</span>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="calc-field" style="margin-top:0;">
+          <label for="usd">Back Market price (USD)</label>
+          <input type="number" id="usd" step="0.01" min="0.01" inputmode="decimal" placeholder="e.g. 500" value="500">
+        </div>
+        <div class="calc-field">
+          <label for="rate">Exchange rate (KES per $1)</label>
+          <input type="number" id="rate" step="0.01" min="1" inputmode="decimal" value="135">
+        </div>
+        <div class="calc-field">
+          <label for="weight">Weight (kg · minimum 1 kg billed)</label>
+          <input type="number" id="weight" step="0.1" min="0.1" inputmode="decimal" value="1">
+          <div class="preset-row">
+            <button type="button" class="preset active" id="p-phone">Phone (1 kg min)</button>
+            <button type="button" class="preset" id="p-laptop">Laptop (2 kg)</button>
+          </div>
+        </div>
+        <div class="calc-err hide" id="calc-err"></div>
+      </div>
+      <div>
+        <div class="receipt">
+          <div class="receipt-title">Itemized receipt (KES)</div>
+          <div class="r-line"><span>Item price (USD × rate)</span><span id="i_item">—</span></div>
+          <div class="r-line"><span>Insurance (3%)</span><span id="i_ins">—</span></div>
+          <div class="r-line"><span id="i_ship_lbl">Shipping ($18/kg × rate)</span><span id="i_ship">—</span></div>
+          <div class="r-line"><span>Service fee (flat)</span><span id="i_fee">KES 2,000</span></div>
+          <div class="r-total"><span>Total landed</span><span id="i_total">—</span></div>
+        </div>
+        <a id="calc-wa" class="btn-wa calc-cta" href="https://wa.me/254742906820">Order this quote on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="modal-backdrop" class="modal-backdrop hide" role="dialog" aria-modal="true" aria-labelledby="m-title">
+  <div class="modal">
+    <div class="modal-top">
+      <div>
+        <div id="m-title" style="font-size:1.1rem;font-weight:900;"></div>
+        <div id="m-meta" style="font-size:0.84rem;color:var(--muted);margin-top:2px;"></div>
+      </div>
+      <button type="button" class="modal-close" id="m-close" aria-label="Close">×</button>
+    </div>
+    <div class="receipt">
+      <div class="receipt-title">Full landed cost breakdown</div>
+      <div class="r-line"><span>Back Market USD price</span><span id="m-usd">—</span></div>
+      <div class="r-line"><span id="m-rate-lbl">Item price</span><span id="m-item">—</span></div>
+      <div class="r-line"><span>Insurance (3%)</span><span id="m-ins">—</span></div>
+      <div class="r-line"><span id="m-ship-lbl">Shipping</span><span id="m-ship">—</span></div>
+      <div class="r-line"><span>Service fee (flat)</span><span id="m-fee">—</span></div>
+      <div class="r-total"><span>Total landed</span><span id="m-total">—</span></div>
+    </div>
+    <div id="m-history-box" style="margin-top:12px;"></div>
+    <div class="modal-actions">
+      <a id="m-bm" class="card-info" style="text-align:center;text-decoration:none;" target="_blank" rel="noopener noreferrer">View on Back Market</a>
+      <a id="m-wa" class="btn-wa" style="padding:10px 12px;font-size:0.86rem;" href="https://wa.me/254742906820">Order on WhatsApp</a>
+    </div>
+  </div>
 </div>
 
-<div class="footer">
-  Dave Finds · @davefinds3 · Unlocked phones only · USA → Kenya · Rate: 135 KES / $1<br>
-  <a href="https://wa.me/254742906820" class="whatsapp-link">Order on WhatsApp: 0742 906 820</a>
-</div>
+<footer>
+  Dave Finds · @davefinds3 · Unlocked only · USA → Kenya · <span id="foot-rate">Rate: 135 KES/$</span><br>
+  <a href="https://wa.me/254742906820">Order on WhatsApp: 0742 906 820</a>
+</footer>
 
 <script>
+const FALLBACK_IMG = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180"><rect width="240" height="180" fill="#f1f5f9"/>' +
+  '<rect x="92" y="28" width="56" height="124" rx="10" fill="#cbd5e1" stroke="#94a3b8" stroke-width="3"/>' +
+  '<rect x="98" y="42" width="44" height="90" rx="4" fill="#e2e8f0"/><circle cx="120" cy="142" r="4" fill="#94a3b8"/></svg>'
+);
+const WA_NUMBER = '254742906820';
+
 let phones = [];
-let data = null;
-async function load(){
-  try{
-    const r = await fetch('price_history.json?v=' + Date.now());
-    data = await r.json();
-    phones = data.deals;
-    setupFilters(data.conditions || [], data.storages || []);
-    renderTrends(phones);
-    renderPhones(phones);
-  }catch(e){
-    document.getElementById('phones').innerHTML =
-      '<div class="empty"><h3>Could not load phones</h3><p>Try again later.</p></div>';
-    console.error(e);
-  }
+let siteData = null;
+
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined && text !== null) node.textContent = String(text);
+  return node;
 }
-function setupConditions(conditions){
-  const sel = document.getElementById('cond');
-  conditions.forEach(c => {
+
+function fmtInt(n) {
+  if (!Number.isFinite(n)) return '—';
+  const rounded = Math.round(n);
+  return rounded.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+}
+
+function fmtMoney(n) {
+  if (!Number.isFinite(n)) return '—';
+  return 'KES ' + fmtInt(n);
+}
+
+function fmtUSD(n) {
+  if (!Number.isFinite(n)) return '—';
+  return '$' + Number(n).toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+}
+
+function waUrl(text) {
+  return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text);
+}
+
+function safeHref(url) {
+  if (typeof url === 'string' && /^https?:\/\//i.test(url)) return url;
+  return '#';
+}
+
+function populateSelect(id, values) {
+  const sel = document.getElementById(id);
+  while (sel.options.length > 1) sel.remove(1);
+  values.forEach(v => {
     const o = document.createElement('option');
-    o.value = c; o.textContent = c;
+    o.value = v;
+    o.textContent = v;
     sel.appendChild(o);
   });
 }
-function setupStorages(storages){
-  const sel = document.getElementById('stor');
-  storages.forEach(s => {
-    const o = document.createElement('option');
-    o.value = s; o.textContent = s;
-    sel.appendChild(o);
-  });
-}
-function setupFilters(conditions, storages){
-  setupConditions(conditions);
-  setupStorages(storages);
-  document.getElementById('search').addEventListener('input', renderPhones);
-  document.getElementById('cond').addEventListener('change', renderPhones);
-  document.getElementById('stor').addEventListener('change', renderPhones);
-  document.getElementById('sort').addEventListener('change', renderPhones);
-}
-function fmt(n){ return n.toFixed(0).replace(/\d(?=(\d{3})+\.)/g, '$&,'); }
-function brandOf(model){
-  const m = model.toLowerCase();
-  if (m.includes('iphone')) return 'iPhone';
-  if (m.includes('samsung') || m.includes('galaxy')) return 'Samsung';
-  if (m.includes('pixel')) return 'Google Pixel';
-  return 'Other';
-}
-function applyFilters(list){
-  const search = document.getElementById('search').value.toLowerCase().trim();
-  const cond = document.getElementById('cond').value;
-  const stor = document.getElementById('stor').value;
-  return list.filter(p => {
-    if (search && !p.Model.toLowerCase().includes(search)) return false;
-    if (cond && p.Condition !== cond) return false;
-    if (stor && p.Storage !== stor) return false;
-    return true;
-  });
-}
-function applySort(list){
-  const sort = document.getElementById('sort').value;
-  const arr = [...list];
-  if (sort === 'price-asc') arr.sort((a,b) => a.Latest_Landed_KES - b.Latest_Landed_KES);
-  else if (sort === 'price-desc') arr.sort((a,b) => b.Latest_Landed_KES - a.Latest_Landed_KES);
-  else if (sort === 'deal') {
-    arr.sort((a,b) => {
-      const pa = a.Deal_Alert.startsWith('DEAL') ? 0 : (a.Deal_Alert.startsWith('ALL-TIME') ? 1 : 2);
-      const pb = b.Deal_Alert.startsWith('DEAL') ? 0 : (b.Deal_Alert.startsWith('ALL-TIME') ? 1 : 2);
-      return pa - pb;
-    });
+
+function updateSummary(data) {
+  const s = data.summary || {};
+  const brands = data.brands || [];
+  const brandLabel = brands.length ? brands.join(', ') : 'Unlocked tech';
+  document.getElementById('nav-sub').textContent = 'Unlocked ' + brandLabel + ' · USA → Kenya';
+  document.getElementById('hero-sub').textContent =
+    'Unlocked ' + brandLabel + ' tracked from Back Market USA. Every price includes the device, 3% insurance, shipping, and flat KES 2,000 service fee.';
+
+  document.getElementById('st-count').textContent = fmtInt(s.total_models || phones.length);
+  document.getElementById('st-brands').textContent = brands.length ? brands.join(' · ') : 'No stock loaded';
+  document.getElementById('st-range').textContent = s.max_kes ? (fmtInt(s.min_kes) + ' – ' + fmtInt(s.max_kes)) : '—';
+
+  const rate = Number(data.rate) || 135;
+  document.getElementById('st-rate').textContent = rate.toFixed(0) + ' KES/$';
+  document.getElementById('foot-rate').textContent = 'Rate: ' + rate.toFixed(0) + ' KES/$';
+  document.getElementById('rate').value = String(rate);
+  if (data.latest_date) {
+    document.getElementById('st-updated').textContent = 'Updated ' + data.latest_date;
   }
-  return arr;
+
+  const dates = data.unique_dates || 0;
+  const activeDeals = (s.deal_count || 0) + (s.low_count || 0);
+  if (dates < 2) {
+    document.getElementById('st-deals').textContent = 'Baseline';
+    document.getElementById('st-dates').textContent = 'Day 1 scan (needs 2+ dates)';
+    document.getElementById('trend-note').textContent = 'First snapshot — price alerts activate after 2+ scans';
+  } else {
+    document.getElementById('st-deals').textContent = fmtInt(activeDeals) + ' active';
+    document.getElementById('st-dates').textContent = dates + ' scan dates tracked';
+    document.getElementById('trend-note').textContent = 'Compared against rolling average across ' + dates + ' dates';
+  }
+
+  document.getElementById('empty-hint').textContent =
+    'Available conditions: ' + ((data.conditions || []).join(', ') || 'none') +
+    ' · Storage: ' + ((data.storages || []).join(', ') || 'none');
 }
-function renderTrends(list){
+
+function renderTrends(list) {
   const container = document.getElementById('trend-list');
+  container.textContent = '';
   const byBrand = {};
-  for (const p of list){
-    const b = brandOf(p.Model);
+  for (const p of list) {
+    const b = p.Brand || 'Other';
     if (!byBrand[b]) byBrand[b] = [];
     byBrand[b].push(p);
   }
   const brands = Object.keys(byBrand).sort();
-  container.innerHTML = '';
-  for (const b of brands){
+  if (!brands.length) {
+    container.appendChild(el('div', 'panel-note', 'No trend data yet.'));
+    return;
+  }
+  for (const b of brands) {
     const items = byBrand[b];
-    const avgPct = items.reduce((s,p)=>s+(p.Pct_vs_Avg||0),0)/items.length;
-    const trend = avgPct <= -7 ? 'down' : (avgPct >= 7 ? 'up' : 'stable');
-    const label = trend === 'down' ? 'Price going down' : (trend === 'up' ? 'Price going up' : 'Stable');
-    const row = document.createElement('div');
-    row.className = 'trend-row';
-    row.innerHTML = `
-      <div class="trend-brand">${b}</div>
-      <span class="trend-pill ${trend}">${label}</span>
-      <span class="trend-avg">${items.length} models · avg ${fmt(items.reduce((s,p)=>s+p.Latest_USD,0)/items.length)} USD</span>
-    `;
+    const hasHistory = items.some(p => (p.History_Points || 0) >= 2);
+    const avgPct = items.reduce((sum, p) => sum + (Number(p.Pct_vs_Avg) || 0), 0) / items.length;
+    const avgUsd = items.reduce((sum, p) => sum + (Number(p.Latest_USD) || 0), 0) / items.length;
+    let pillClass = 'neutral';
+    let pillText = 'Baseline logged';
+    if (hasHistory) {
+      if (avgPct <= -7) { pillClass = 'down'; pillText = 'Trending down (' + avgPct.toFixed(1) + '%)'; }
+      else if (avgPct >= 7) { pillClass = 'up'; pillText = 'Trending up (+' + avgPct.toFixed(1) + '%)'; }
+      else { pillClass = 'neutral'; pillText = 'Stable'; }
+    }
+    const row = el('div', 'trend-row');
+    row.appendChild(el('div', 'trend-brand', b));
+    row.appendChild(el('span', 'pill ' + pillClass, pillText));
+    row.appendChild(el('span', 'trend-avg', items.length + ' model' + (items.length === 1 ? '' : 's') + ' · avg ' + fmtUSD(avgUsd)));
     container.appendChild(row);
   }
 }
-function renderPhones(){
+
+function applyFilters(list) {
+  const search = document.getElementById('search').value.toLowerCase().trim();
+  const cond = document.getElementById('cond').value;
+  const stor = document.getElementById('stor').value;
+  const maxKes = parseFloat(document.getElementById('maxkes').value) || 0;
+  return list.filter(p => {
+    if (search) {
+      const hay = (p.Model + ' ' + (p.Storage || '') + ' ' + (p.Condition || '') + ' ' + (p.Brand || '')).toLowerCase();
+      if (!hay.includes(search)) return false;
+    }
+    if (cond && p.Condition !== cond) return false;
+    if (stor && p.Storage !== stor) return false;
+    if (maxKes && p.Latest_Landed_KES > maxKes) return false;
+    return true;
+  });
+}
+
+function applySort(list) {
+  const sort = document.getElementById('sort').value;
+  const arr = list.slice();
+  if (sort === 'price-asc') arr.sort((a, b) => a.Latest_Landed_KES - b.Latest_Landed_KES);
+  else if (sort === 'price-desc') arr.sort((a, b) => b.Latest_Landed_KES - a.Latest_Landed_KES);
+  else if (sort === 'rating-desc') arr.sort((a, b) => (b.Rating || 0) - (a.Rating || 0) || a.Latest_Landed_KES - b.Latest_Landed_KES);
+  else if (sort === 'deal') {
+    const rank = p => p.Deal_Alert.startsWith('DEAL') ? 0 : (p.Deal_Alert.startsWith('ALL-TIME') ? 1 : 2);
+    arr.sort((a, b) => rank(a) - rank(b) || a.Latest_Landed_KES - b.Latest_Landed_KES);
+  }
+  return arr;
+}
+
+function hasActiveFilter() {
+  return Boolean(
+    document.getElementById('search').value.trim() ||
+    document.getElementById('cond').value ||
+    document.getElementById('stor').value ||
+    document.getElementById('maxkes').value
+  );
+}
+
+function resetFilters() {
+  document.getElementById('search').value = '';
+  document.getElementById('cond').value = '';
+  document.getElementById('stor').value = '';
+  document.getElementById('maxkes').value = '';
+  document.getElementById('sort').value = 'price-asc';
+  renderPhones();
+}
+
+function buildSparkline(history) {
+  const svgNS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(svgNS, 'svg');
+  svg.setAttribute('viewBox', '0 0 260 48');
+  svg.setAttribute('class', 'spark');
+  const vals = history.map(h => h.usd);
+  const min = Math.min(...vals);
+  const max = Math.max(...vals);
+  const span = max - min || 1;
+  const pts = vals.map((v, i) => {
+    const x = history.length === 1 ? 130 : (i / (history.length - 1)) * 244 + 8;
+    const y = 40 - ((v - min) / span) * 30;
+    return x.toFixed(1) + ',' + y.toFixed(1);
+  }).join(' ');
+  const poly = document.createElementNS(svgNS, 'polyline');
+  poly.setAttribute('fill', 'none');
+  poly.setAttribute('stroke', '#16a34a');
+  poly.setAttribute('stroke-width', '2.5');
+  poly.setAttribute('points', pts);
+  svg.appendChild(poly);
+  return svg;
+}
+
+function openModal(p) {
+  document.getElementById('m-title').textContent = p.Model;
+  document.getElementById('m-meta').textContent =
+    [p.Storage || 'Storage n/a', p.Condition || 'Condition n/a', 'Unlocked', p.Rating ? ('★ ' + Number(p.Rating).toFixed(2)) : null]
+      .filter(Boolean).join(' · ');
+  document.getElementById('m-usd').textContent = fmtUSD(p.Latest_USD);
+  document.getElementById('m-rate-lbl').textContent = 'Item price (× ' + Number(p.Exchange_Rate || 135).toFixed(0) + ')';
+  document.getElementById('m-item').textContent = fmtMoney(p.Item_KES);
+  document.getElementById('m-ins').textContent = fmtMoney(p.Insurance_KES);
+  document.getElementById('m-ship-lbl').textContent = 'Shipping ($18/kg × ' + Number(p.Weight_kg || 1) + ' kg)';
+  document.getElementById('m-ship').textContent = fmtMoney(p.Shipping_KES);
+  document.getElementById('m-fee').textContent = fmtMoney(p.Service_Fee_KES);
+  document.getElementById('m-total').textContent = fmtMoney(p.Latest_Landed_KES);
+
+  const hbox = document.getElementById('m-history-box');
+  hbox.textContent = '';
+  const hist = p.History || [];
+  if (hist.length >= 2) {
+    hbox.appendChild(el('div', 'panel-note', 'Price history (' + hist.length + ' dates): ' + fmtUSD(p.All_Time_Low_USD) + ' low – ' + fmtUSD(p.All_Time_High_USD) + ' high'));
+    hbox.appendChild(buildSparkline(hist));
+  } else {
+    hbox.appendChild(el('div', 'panel-note', 'First quote logged on ' + (p.Date || 'today') + '. Trend alerts activate once 2+ scan dates are recorded.'));
+  }
+
+  const bm = document.getElementById('m-bm');
+  bm.href = safeHref(p.BackMarket_URL);
+  const waText = 'DM PHONE to order: ' + p.Model + ' | ' + (p.Storage || 'Storage n/a') + ' | ' +
+    (p.Condition || 'Condition n/a') + ' | ' + fmtMoney(p.Latest_Landed_KES) + ' (' + fmtUSD(p.Latest_USD) + ')';
+  document.getElementById('m-wa').href = waUrl(waText);
+  document.getElementById('modal-backdrop').classList.remove('hide');
+}
+
+function closeModal() {
+  document.getElementById('modal-backdrop').classList.add('hide');
+}
+
+function renderPhones() {
   const filtered = applyFilters(phones);
   const sorted = applySort(filtered);
   const container = document.getElementById('phones');
   const noResults = document.getElementById('no-results');
-  const countEl = document.getElementById('count');
-  countEl.textContent = sorted.length + ' phone' + (sorted.length !== 1 ? 's' : '');
-  if (sorted.length === 0){
+  document.getElementById('count').textContent = sorted.length + ' model' + (sorted.length === 1 ? '' : 's');
+  document.getElementById('reset-filters').classList.toggle('hide', !hasActiveFilter());
+
+  container.textContent = '';
+  if (!sorted.length) {
     noResults.classList.remove('hide');
-    container.innerHTML = '';
     return;
   }
   noResults.classList.add('hide');
-  container.innerHTML = '';
-  for (const p of sorted){
-    const card = document.createElement('div');
-    card.className = 'card';
-    const img = p.Image_URL ? p.Image_URL : 'https://via.placeholder.com/300x180?text=Phone';
-    const badgeDeal = p.Deal_Alert.startsWith('DEAL')
-      ? '<span class="card-badge deal">DEAL 7%+ OFF</span>'
-      : (p.Deal_Alert.startsWith('ALL-TIME') ? '<span class="card-badge low">ALL-TIME LOW</span>' : '');
-    const badgeTrend = p.Trend === 'declining'
-      ? '<span class="card-badge down">Price going down</span>'
-      : (p.Trend === 'surging' ? '<span class="card-badge up">Price going up</span>' : '<span class="card-badge stable">Stable</span>');
-    const waMsg = encodeURIComponent(
-      'DM PHONE to order: ' + p.Model + ' | ' + (p.Storage || 'Storage n/a') + ' | ' +
-      (p.Condition || 'Condition n/a') + ' | KES ' + fmt(p.Latest_Landed_KES)
-    );
-    card.innerHTML = `
-      <img class="card-img" src="${img}" alt="${p.Model}">
-      <div class="card-body">
-        <div class="card-title">${p.Model}</div>
-        <div class="card-meta">${p.Storage || 'Storage n/a'} · ${p.Condition || 'Condition n/a'} · Unlocked</div>
-        <div class="card-price">KES <span class="kes">${fmt(p.Latest_Landed_KES)}</span></div>
-        ${badgeDeal}${badgeTrend}
-        <button class="card-btn" onclick="location.href='https://wa.me/254742906820?text=${waMsg}'">
-          DM 'PHONE' to order on WhatsApp
-        </button>
-      </div>`;
+
+  for (const p of sorted) {
+    const card = el('article', 'card');
+
+    const media = el('div', 'card-media');
+    const img = el('img', 'card-img');
+    img.src = safeHref(p.Image_URL) !== '#' ? p.Image_URL : FALLBACK_IMG;
+    img.alt = p.Model;
+    img.loading = 'lazy';
+    img.addEventListener('error', () => { img.src = FALLBACK_IMG; }, { once: true });
+    media.appendChild(img);
+    if (typeof p.Rating === 'number' && Number.isFinite(p.Rating)) {
+      media.appendChild(el('span', 'card-rating', '★ ' + p.Rating.toFixed(1)));
+    }
+    card.appendChild(media);
+
+    const body = el('div', 'card-body');
+    body.appendChild(el('h3', 'card-title', p.Model));
+    body.appendChild(el('div', 'card-meta', (p.Storage || 'Storage n/a') + ' · ' + (p.Condition || 'Condition n/a') + ' · Unlocked'));
+    body.appendChild(el('div', 'card-price', fmtMoney(p.Latest_Landed_KES)));
+    body.appendChild(el('div', 'card-usd', fmtUSD(p.Latest_USD) + ' on Back Market · incl. shipping & fees'));
+
+    const badges = el('div', 'badges');
+    if (p.Deal_Alert === 'DEAL (7%+ OFF)') {
+      badges.appendChild(el('span', 'pill deal', 'DEAL ' + Math.abs(p.Pct_vs_Avg).toFixed(0) + '% OFF'));
+    } else if (p.Deal_Alert === 'ALL-TIME LOW') {
+      badges.appendChild(el('span', 'pill low', 'ALL-TIME LOW'));
+    }
+    if (p.Trend === 'baseline') {
+      badges.appendChild(el('span', 'pill neutral', 'Tracking'));
+    } else if (p.Trend === 'declining') {
+      badges.appendChild(el('span', 'pill down', 'Price down'));
+    } else if (p.Trend === 'surging') {
+      badges.appendChild(el('span', 'pill up', 'Price up'));
+    } else {
+      badges.appendChild(el('span', 'pill neutral', 'Stable'));
+    }
+    body.appendChild(badges);
+
+    const actions = el('div', 'card-actions');
+    const waBtn = el('button', 'card-wa', 'Order on WhatsApp');
+    waBtn.type = 'button';
+    waBtn.addEventListener('click', () => {
+      const msg = 'DM PHONE to order: ' + p.Model + ' | ' + (p.Storage || 'Storage n/a') + ' | ' +
+        (p.Condition || 'Condition n/a') + ' | ' + fmtMoney(p.Latest_Landed_KES);
+      window.open(waUrl(msg), '_blank', 'noopener,noreferrer');
+    });
+    const infoBtn = el('button', 'card-info', 'Receipt');
+    infoBtn.type = 'button';
+    infoBtn.addEventListener('click', () => openModal(p));
+    actions.appendChild(waBtn);
+    actions.appendChild(infoBtn);
+    body.appendChild(actions);
+
+    card.appendChild(body);
     container.appendChild(card);
   }
 }
-function calc(){
-  const usd = parseFloat(document.getElementById('usd').value) || 0;
-  const rate = parseFloat(document.getElementById('rate').value) || 135;
-  const weight = Math.max(1, parseFloat(document.getElementById('weight').value) || 1);
+
+function calc() {
+  const usd = parseFloat(document.getElementById('usd').value);
+  const rate = parseFloat(document.getElementById('rate').value);
+  const rawWeight = parseFloat(document.getElementById('weight').value);
+  const errEl = document.getElementById('calc-err');
+
+  if (!Number.isFinite(usd) || usd <= 0 || !Number.isFinite(rate) || rate <= 0 || !Number.isFinite(rawWeight) || rawWeight <= 0) {
+    errEl.textContent = 'Enter positive numbers for USD price, exchange rate, and weight.';
+    errEl.classList.remove('hide');
+    ['i_item', 'i_ins', 'i_ship', 'i_total'].forEach(id => { document.getElementById(id).textContent = '—'; });
+    document.getElementById('calc-wa').href = waUrl('DM PHONE to order');
+    return;
+  }
+  errEl.classList.add('hide');
+
+  const w = Math.max(1, rawWeight);
   const item = usd * rate;
   const ins = item * 0.03;
-  const ship = weight * 18 * rate;
+  const ship = w * 18 * rate;
   const fee = 2000;
   const total = item + ins + ship + fee;
-  document.getElementById('i_total').textContent = fmt(total);
-  document.getElementById('receipt').classList.remove('hide');
+
+  document.getElementById('i_item').textContent = fmtMoney(item);
+  document.getElementById('i_ins').textContent = fmtMoney(ins);
+  document.getElementById('i_ship_lbl').textContent = 'Shipping ($18/kg × ' + w.toFixed(w % 1 === 0 ? 0 : 1) + ' kg)';
+  document.getElementById('i_ship').textContent = fmtMoney(ship);
+  document.getElementById('i_fee').textContent = fmtMoney(fee);
+  document.getElementById('i_total').textContent = fmtMoney(total);
+
+  const msg = 'DM PHONE — quote request: ' + fmtUSD(usd) + ' @ ' + rate.toFixed(0) + ' KES/$ (' + w + ' kg) | Total ' + fmtMoney(total);
+  document.getElementById('calc-wa').href = waUrl(msg);
 }
+
+async function load() {
+  try {
+    const r = await fetch('price_history.json?v=' + Date.now());
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    siteData = await r.json();
+    phones = Array.isArray(siteData.deals) ? siteData.deals : [];
+    populateSelect('cond', siteData.conditions || []);
+    populateSelect('stor', siteData.storages || []);
+    updateSummary(siteData);
+    renderTrends(phones);
+    renderPhones();
+    calc();
+  } catch (e) {
+    const box = document.getElementById('phones');
+    box.textContent = '';
+    const empty = el('div', 'empty');
+    empty.style.gridColumn = '1 / -1';
+    empty.appendChild(el('h3', '', 'Could not load listings'));
+    empty.appendChild(el('p', '', 'Check back shortly or message us on WhatsApp.'));
+    box.appendChild(empty);
+    console.error(e);
+  }
+}
+
+['search', 'cond', 'stor', 'maxkes', 'sort'].forEach(id => {
+  const evt = id === 'search' ? 'input' : 'change';
+  document.getElementById(id).addEventListener(evt, renderPhones);
+});
+document.getElementById('reset-filters').addEventListener('click', resetFilters);
+document.getElementById('empty-reset').addEventListener('click', resetFilters);
+['usd', 'rate', 'weight'].forEach(id => document.getElementById(id).addEventListener('input', calc));
+document.getElementById('p-phone').addEventListener('click', () => {
+  document.getElementById('weight').value = '1';
+  document.getElementById('p-phone').classList.add('active');
+  document.getElementById('p-laptop').classList.remove('active');
+  calc();
+});
+document.getElementById('p-laptop').addEventListener('click', () => {
+  document.getElementById('weight').value = '2';
+  document.getElementById('p-laptop').classList.add('active');
+  document.getElementById('p-phone').classList.remove('active');
+  calc();
+});
+document.getElementById('m-close').addEventListener('click', closeModal);
+document.getElementById('modal-backdrop').addEventListener('click', e => {
+  if (e.target.id === 'modal-backdrop') closeModal();
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+calc();
 load();
 </script>
 </body>
