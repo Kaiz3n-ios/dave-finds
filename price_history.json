@@ -1,7 +1,19 @@
 {
- "generated_at": "2026-12-18 16:58 UTC",
+ "generated_at": "2026-12-18 17:05 UTC",
  "rate": 135.0,
  "total_rows": 38,
+ "conditions": [
+  "Excellent",
+  "Fair",
+  "Good"
+ ],
+ "storages": [
+  "64 GB",
+  "128 GB",
+  "256 GB",
+  "512 GB",
+  "2000 GB"
+ ],
  "deals": [
   {
    "Model": "iPhone SE (2020) • Unlocked",
