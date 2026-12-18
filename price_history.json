@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 17:26 UTC",
+ "generated_at": "2026-12-18 17:31 UTC",
  "rate": 135.0,
  "total_rows": 38,
  "conditions": [
@@ -162,12 +162,12 @@
   {
    "Model": "iPhone 12 • Unlocked",
    "Storage": "64 GB",
-   "Condition": "Good",
+   "Condition": "Fair",
    "Date": "2026-12-18",
-   "Latest_USD": 172.0,
-   "Avg_USD": 172.0,
-   "All_Time_Low_USD": 172.0,
-   "Latest_Landed_KES": 28346.6,
+   "Latest_USD": 187.49,
+   "Avg_USD": 187.49,
+   "All_Time_Low_USD": 187.49,
+   "Latest_Landed_KES": 30500.48,
    "Deal_Alert": "ALL-TIME LOW",
    "Pct_vs_Avg": 0.0,
    "Trend": "stable",
