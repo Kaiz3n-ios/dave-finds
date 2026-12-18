@@ -3,136 +3,154 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dave Finds — Landed Cost Tracker</title>
+<title>Dave Finds — Unlocked iPhones from USA, delivered to Kenya</title>
 <style>
 * { box-sizing: border-box; }
 body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-       background: #0f172a; color: #e2e8f0; margin: 0; padding: 12px; }
-header { border-bottom: 1px solid #334155; padding-bottom: 10px; margin-bottom: 14px;
-         display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; }
-h1 { font-size: 1.05rem; margin: 0; letter-spacing: 0.5px; text-transform: uppercase; }
-.sub { font-size: 0.75rem; color: #94a3b8; margin-top: 2px; }
-.badge { font-size: 0.7rem; padding: 2px 8px; border-radius: 10px; font-weight: 700; text-transform: uppercase; }
-.badge.deal { background: #fef3c7; color: #92400e; }
-.badge.low { background: #dcfce7; color: #166534; }
-.badge.normal { background: #e2e8f0; color: #475569; }
-.card { background: #1e293b; border-radius: 10px; padding: 12px; margin-bottom: 12px; }
-.section-title { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.5px;
-                 color: #94a3b8; margin: 0 0 8px 0; padding-top: 8px; border-top: 1px solid #334155; }
-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
-th { text-align: left; color: #94a3b8; font-size: 0.7rem; text-transform: uppercase; padding: 6px 4px; border-bottom: 1px solid #334155; }
-td { padding: 6px 4px; border-bottom: 1px solid #263446; }
-td.price { font-variant-numeric: tabular-nums; color: #38bdf8; }
-td.total { font-weight: 700; color: #fbbf24; font-variant-numeric: tabular-nums; }
-.receipt { background: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 10px; margin-top: 8px; }
-.line { display: flex; justify-content: space-between; padding: 4px 0; font-size: 0.85rem; }
-.line .lbl { color: #94a3b8; }
-.line .val { font-variant-numeric: tabular-nums; }
-.total-line { border-top: 2px solid #38bdf8; margin-top: 6px; padding-top: 6px;
-              font-weight: 800; color: #fff; font-size: 1rem; }
-label { display: block; font-size: 0.78rem; color: #94a3b8; margin-bottom: 4px; }
-input, select { width: 100%; background: #0f172a; border: 1px solid #475569; border-radius: 6px;
-                color: #fff; padding: 8px 10px; font-size: 0.95rem; margin-top: 4px; }
-input:focus, select:focus { outline: none; border-color: #38bdf8; }
-button.calc { width: 100%; background: #38bdf8; color: #000; border: none; border-radius: 8px;
-              padding: 10px; font-weight: 800; font-size: 1rem; margin-top: 8px; cursor: pointer; }
-button.calc:active { background: #7dd3fc; }
-.cta { text-align: center; margin-top: 10px; }
-.cta button { background: #10b981; color: #fff; border: none; border-radius: 8px;
-              padding: 10px 16px; font-weight: 800; width: 100%; cursor: pointer; }
-.cta button:active { background: #34d399; }
-.note { font-size: 0.72rem; color: #64748b; margin-top: 6px; line-height: 1.4; }
+       background: #fafafa; color: #111; margin: 0; padding: 0; }
+header { background: #000; color: #fff; padding: 14px 16px; text-align: center; }
+header h1 { margin: 0; font-size: 1.3rem; letter-spacing: 0.5px; }
+header p { margin: 4px 0 0 0; font-size: 0.85rem; color: #aaa; }
+.hero { background: #000; color: #fff; text-align: center; padding: 26px 16px; }
+.hero h2 { margin: 0 0 8px 0; font-size: 1.5rem; }
+.hero p { margin: 0 0 16px 0; font-size: 1rem; color: #ddd; }
+.cta-bar { display: inline-block; background: #25d366; color: #fff; border: none;
+           border-radius: 8px; padding: 12px 20px; font-weight: 800; font-size: 1rem;
+           text-decoration: none; cursor: pointer; }
+.cta-bar:active { background: #1ebe57; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        gap: 14px; padding: 16px; max-width: 1100px; margin: 0 auto; }
+.card { background: #fff; border: 1px solid #ddd; border-radius: 10px;
+        overflow: hidden; display: flex; flex-direction: column; height: 100%; }
+.card-img { width: 100%; height: 190px; background: #eee; object-fit: cover; display: block; }
+.card-body { padding: 12px; flex: 1; display: flex; flex-direction: column; }
+.card-title { font-size: 1rem; font-weight: 800; margin: 0 0 6px 0; line-height: 1.25; }
+.card-meta { font-size: 0.8rem; color: #666; margin: 0 0 10px 0; line-height: 1.4; }
+.card-price { font-size: 1.35rem; font-weight: 900; color: #000; margin: 0 0 4px 0; }
+.card-price .kes { color: #25d366; }
+.card-badge { display: inline-block; font-size: 0.72rem; font-weight: 800;
+              border-radius: 6px; padding: 3px 8px; margin-top: 8px; }
+.card-badge.deal { background: #fdecec; color: #b00; }
+.card-badge.low { background: #ecfdf5; color: #065f46; }
+.card-btn { margin-top: 10px; background: #25d366; color: #fff; border: none;
+            border-radius: 8px; padding: 10px; font-weight: 800; font-size: 0.95rem;
+            width: 100%; cursor: pointer; text-align: left; }
+.card-btn:active { background: #1ebe57; }
+.empty { text-align: center; padding: 40px; color: #666; }
+.section { max-width: 1100px; margin: 0 auto; padding: 26px 16px; }
+.section h3 { font-size: 1.1rem; margin: 0 0 14px 0; color: #000; }
+.calculator { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 16px; }
+.calculator label { display: block; font-size: 0.8rem; color: #666; margin-top: 12px; margin-bottom: 4px; }
+.calculator input { width: 100%; border: 1px solid #ccc; border-radius: 6px;
+                    padding: 10px; font-size: 1rem; background: #fafafa; }
+.calculator button.calc { width: 100%; background: #000; color: #fff; border: none;
+                          border-radius: 8px; padding: 12px; font-weight: 800;
+                          font-size: 1rem; margin-top: 14px; cursor: pointer; }
+.calculator button.calc:active { background: #333; }
+.receipt { background: #f7f7f7; border: 1px solid #ddd; border-radius: 8px; padding: 12px;
+           margin-top: 14px; }
+.receipt .line { display: flex; justify-content: space-between; padding: 5px 0;
+                 font-size: 0.9rem; border-bottom: 1px solid #eee; }
+.receipt .line:last-child { border-bottom: none; font-weight: 800; color: #000;
+                            font-size: 1.1rem; border-top: 2px solid #25d366;
+                            margin-top: 8px; padding-top: 8px; }
+.receipt .lbl { color: #666; }
+.receipt .kes { color: #25d366; font-weight: 800; }
+.explainer { font-size: 0.85rem; color: #666; line-height: 1.5; margin-top: 10px; }
+.footer { background: #000; color: #888; text-align: center; padding: 20px 16px;
+          font-size: 0.8rem; }
+.whatsapp-link { color: #25d366; text-decoration: none; font-weight: 800; }
 .hide { display: none; }
-.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-@media (max-width: 600px) { .grid-2 { grid-template-columns: 1fr; } }
+.tel { color: #25d366; text-decoration: none; font-weight: 800; }
+@media (max-width: 480px) { .hero h2 { font-size: 1.2rem; } }
 </style>
 </head>
 <body>
 <header>
-  <div><h1>Dave Finds</h1><div class="sub">Back Market price tracker · USA tech → Kenya · 135 KES / $1</div></div>
-  <div id="stamp" class="sub"></div>
+  <h1>Dave Finds</h1>
+  <p>Unlocked iPhones from the USA · Delivered to Kenya</p>
 </header>
 
-<div class="grid-2">
-  <div class="card">
-    <div class="section-title">Live Deal Radar</div>
-    <p id="empty" class="note hide">No data yet — run the weekly scraper.</p>
-    <table id="deals"><thead><tr>
-      <th>Model · Storage · Condition</th><th>Latest USD</th><th>Avg USD</th><th>Landed KES</th><th>Alert</th>
-    </tr></thead><tbody></tbody></table>
-  </div>
+<div class="hero">
+  <h2>Buy unlocked iPhones · Real landed cost to your door</h2>
+  <p>Prices include the phone, 3% insurance, shipping, and KES 2,000 service fee.<br>
+     Exchange rate: 135 KES per $1</p>
+  <a href="https://wa.me/254742906820" class="cta-bar">DM 'PHONE' on WhatsApp to order</a>
+</div>
 
-  <div class="card">
-    <div class="section-title">Landed Cost Calculator</div>
-    <label>Model</label>
-    <select id="model"></select>
-    <label>Back Market price (USD)</label>
-    <input type="number" id="usd" step="0.01" placeholder="auto-fills from live data">
-    <label>Exchange rate (KES per $1)</label>
-    <input type="number" id="rate" step="0.01" value="135">
-    <label>Weight (kg)</label>
-    <input type="number" id="weight" step="0.1" value="1" min="1">
-    <div class="note">1 kg min for phones · 2 kg for MacBooks/laptops</div>
-    <button class="calc" onclick="calc()">Calculate landed cost</button>
-    <div id="receipt" class="receipt hide">
-      <div class="line"><span class="lbl">Item price (USD × rate)</span><span class="val" id="i_item">—</span></div>
-      <div class="line"><span class="lbl">Insurance fee (3%)</span><span class="val" id="i_ins">—</span></div>
-      <div class="line"><span class="lbl">Shipping ($18/kg × rate)</span><span class="val" id="i_ship">—</span></div>
-      <div class="line"><span class="lbl">Service fee (flat)</span><span class="val" id="i_fee">—</span></div>
-      <div class="total-line"><span>Total landed cost</span><span id="i_total">—</span></div>
-    </div>
-    <div class="cta"><button>DM 'PHONE' to order</button></div>
-    <div class="note">No hidden fees. Item + 3% insurance + shipping ($18/kg, min 1 kg) + KES 2,000 service fee.</div>
+<div class="section">
+  <h3>Available phones</h3>
+  <div id="phones" class="grid">
+    <div class="empty">Loading phones…</div>
   </div>
 </div>
 
+<div class="section calculator">
+  <h3>Calculate landed cost</h3>
+  <label>Back Market price (USD)</label>
+  <input type="number" id="usd" step="0.01" placeholder="e.g. 500">
+  <label>Exchange rate (KES per $1)</label>
+  <input type="number" id="rate" step="0.01" value="135">
+  <label>Weight (kg)</label>
+  <input type="number" id="weight" step="0.1" value="1" min="1">
+  <button class="calc" onclick="calc()">Calculate total KES</button>
+  <div id="receipt" class="receipt hide">
+    <div class="line"><span class="lbl">Item price</span><span class="val kes" id="i_item">—</span></div>
+    <div class="line"><span class="lbl">Insurance (3%)</span><span class="val kes" id="i_ins">—</span></div>
+    <div class="line"><span class="lbl">Shipping ($18/kg)</span><span class="val kes" id="i_ship">—</span></div>
+    <div class="line"><span class="lbl">Service fee</span><span class="val kes" id="i_fee">—</span></div>
+    <div class="line"><span class="lbl">Total to pay</span><span class="val kes" id="i_total">—</span></div>
+  </div>
+  <p class="explainer">No hidden fees. Item + 3% insurance + shipping ($18 per kg, minimum 1 kg for phones) + KES 2,000 service fee.<br>
+  Ready to order? <a href="https://wa.me/254742906820" class="tel">DM 'PHONE' on WhatsApp</a>.</p>
+</div>
+
+<div class="footer">
+  Dave Finds · @davefinds3 · Unlocked phones only · USA → Kenya · Rate: 135 KES / $1<br>
+  <a href="https://wa.me/254742906820" class="whatsapp-link">Order on WhatsApp: 0742 906 820</a>
+</div>
+
 <script>
-let data = null;
+let phones = [];
 async function load(){
   try{
     const r = await fetch('price_history.json?v=' + Date.now());
-    data = await r.json();
-    document.getElementById('stamp').textContent = 'Updated ' + data.generated_at +
-      ' · ' + data.total_rows + ' rows · rate ' + data.rate + ' KES/$';
-    renderDeals(data.deals);
-    fillModels(data.deals);
+    const data = await r.json();
+    phones = data.deals;
+    document.getElementById('phones').innerHTML = '';
+    renderPhones(phones);
   }catch(e){
-    document.getElementById('empty').classList.remove('hide');
+    document.getElementById('phones').innerHTML =
+      '<div class="empty">Could not load phones. Try again later.</div>';
     console.error(e);
   }
 }
-function fmt(n){
-  return n.toFixed(2).replace(/\d(?=(\d{3})+\.)/g, '$&,');
-}
-function renderDeals(deals){
-  const tbody = document.querySelector('#deals tbody');
-  tbody.innerHTML = '';
-  for (const d of deals){
-    const tr = document.createElement('tr');
-    const cls = d.Deal_Alert.startsWith('DEAL') ? 'deal' :
-                (d.Deal_Alert.startsWith('ALL-TIME') ? 'low' : 'normal');
-    tr.innerHTML = `<td><strong>${d.Model}</strong> ${d.Storage} ${d.Condition}</td>
-      <td class="price">${d.Latest_USD.toFixed(2)}</td>
-      <td class="price">${d.Avg_USD.toFixed(2)}</td>
-      <td class="total">${d.Latest_Landed_KES.toFixed(0)}</td>
-      <td><span class="badge ${cls}">${d.Deal_Alert}</span></td>`;
-    tbody.appendChild(tr);
+function fmt(n){ return n.toFixed(0).replace(/\d(?=(\d{3})+\.)/g, '$&,'); }
+function renderPhones(list){
+  const container = document.getElementById('phones');
+  container.innerHTML = '';
+  if (!list.length){ container.innerHTML = '<div class="empty">No phones available.</div>'; return; }
+  for (const p of list){
+    const card = document.createElement('div');
+    card.className = 'card';
+    const img = p.Image_URL ? p.Image_URL : 'https://via.placeholder.com/300x190?text=iPhone';
+    const badge = p.Deal_Alert.startsWith('DEAL')
+      ? '<span class="card-badge deal">DEAL 7%+ OFF</span>'
+      : (p.Deal_Alert.startsWith('ALL-TIME')
+        ? '<span class="card-badge low">ALL-TIME LOW</span>' : '');
+    card.innerHTML = `
+      <img class="card-img" src="${img}" alt="${p.Model}">
+      <div class="card-body">
+        <div class="card-title">${p.Model}</div>
+        <div class="card-meta">${p.Storage || 'Storage n/a'} · ${p.Condition || 'Condition n/a'} · Unlocked</div>
+        <div class="card-price">KES <span class="kes">${fmt(p.Latest_Landed_KES)}</span></div>
+        ${badge}
+        <button class="card-btn" onclick="location.href='https://wa.me/254742906820?text=DM+PHONE+to+order+${encodeURIComponent(p.Model)}+${p.Storage}+${p.Condition}+KES+${fmt(p.Latest_Landed_KES)}'">
+          DM 'PHONE' to order on WhatsApp
+        </button>
+      </div>`;
+    container.appendChild(card);
   }
-}
-function fillModels(deals){
-  const sel = document.getElementById('model');
-  const seen = new Set();
-  for (const d of deals){
-    const key = d.Model + ' | ' + d.Storage + ' | ' + d.Condition;
-    if (seen.has(key)) continue;
-    seen.add(key);
-    const o = document.createElement('option');
-    o.value = d.Latest_USD.toFixed(2);
-    o.textContent = key + ' — $' + d.Latest_USD.toFixed(2) +
-      ' (landed ' + d.Latest_Landed_KES.toFixed(0) + ' KES)';
-    sel.appendChild(o);
-  }
-  sel.onchange = () => { document.getElementById('usd').value = sel.value; };
 }
 function calc(){
   const usd = parseFloat(document.getElementById('usd').value) || 0;
